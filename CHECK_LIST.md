@@ -1,4 +1,4 @@
-## Certificate Status (Updated at 2027-01-01 03:56:32)
+## Certificate Status (Updated at 2027-01-02 03:37:41)
 | Domain | Expiry Date (EC) | Issuer (EC) | Expiry Date (RSA) | Issuer (RSA) |
 |--------|------------------|-------------|-------------------|--------------|
 | eooit.cn | Mar 31 13:54:00 2027 GMT |  O=Let's Encrypt | Mar 31 13:54:05 2027 GMT |  O=Let's Encrypt |
